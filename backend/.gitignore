@@ -1,0 +1,33 @@
+# Node
+frontend/node_modules
+frontend/dist
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.pytest_cache/
+
+# Environment Variables
+backend/.env
+frontend/.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Build
+dist/
+build/
+
+# FAISS (optional if you regenerate the index)
+backend/faiss_index/index.bin
+
+# Python cache
+*.pyo
+*.pyd
