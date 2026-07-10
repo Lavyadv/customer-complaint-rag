@@ -1,33 +1,36 @@
-# Node
-frontend/node_modules
-frontend/dist
-
-# Python
-backend/venv/
-backend/__pycache__/
-backend/**/*.pyc
-backend/.pytest_cache/
-
+# ==========================
 # Environment Variables
-backend/.env
-frontend/.env
+# ==========================
+.env
+*.env
 
-# VS Code
-.vscode/
+# ==========================
+# Python
+# ==========================
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
 
+# ==========================
 # macOS
+# ==========================
 .DS_Store
 
+# ==========================
 # Logs
+# ==========================
 *.log
 
+# ==========================
 # Build
+# ==========================
 dist/
 build/
 
-# FAISS (optional if you regenerate the index)
-backend/faiss_index/index.bin
-
-# Python cache
-*.pyo
-*.pyd
+# ==========================
+# FAISS (optional)
+# Remove this line if you want to keep the index in Git
+# ==========================
+faiss_index/index.bin
