@@ -1,13 +1,12 @@
+import WelcomeBanner from "@/components/dashboard/WelcomeBanner";
+import StatsGrid from "@/components/dashboard/StatsGrid";
+
 export default function Dashboard() {
   return (
-    <div className="space-y-4">
-      <h1 className="text-3xl font-bold">
-        Dashboard
-      </h1>
+    <div className="space-y-8">
+      <WelcomeBanner />
 
-      <p className="text-muted-foreground">
-        Welcome to the AI Customer Complaint Intelligence Platform.
-      </p>
+      <StatsGrid />
     </div>
   );
 }

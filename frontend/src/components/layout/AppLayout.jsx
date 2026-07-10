@@ -1,17 +1,18 @@
+import { Outlet } from "react-router-dom";
 import Sidebar from "./Sidebar";
 import Navbar from "./Navbar";
 import PageContainer from "./PageContainer";
 
-export default function AppLayout({ children }) {
+export default function AppLayout() {
   return (
-    <div className="min-h-screen bg-slate-50 flex">
+    <div className="min-h-screen flex bg-slate-50">
       <Sidebar />
 
-      <div className="flex-1 flex flex-col">
+      <div className="flex flex-1 flex-col">
         <Navbar />
 
         <PageContainer>
-          {children}
+          <Outlet />
         </PageContainer>
       </div>
     </div>

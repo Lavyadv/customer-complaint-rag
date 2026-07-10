@@ -1,0 +1,11 @@
+BACKEND
+to start server
+source venv/bin/activate
+
+next   
+uvicorn app:app --reload
+
+FRONTEND
+
+npm run dev
+

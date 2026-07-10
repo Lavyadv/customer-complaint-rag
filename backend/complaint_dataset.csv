@@ -1,0 +1,13 @@
+Complaint,Category,Subcategory
+My package has not arrived,Delivery,Late Delivery
+Order delayed for 10 days,Delivery,Late Delivery
+Received a damaged laptop,Product,Damaged Product
+Phone screen is cracked,Product,Damaged Product
+Charged twice for my order,Payment,Double Charge
+Refund has not been processed,Refund,Refund Delay
+Wrong product delivered,Delivery,Wrong Product
+Cannot login to my account,Technical,Authentication
+Website is very slow,Technical,Performance
+Application keeps crashing,Technical,Application Error
+
+
